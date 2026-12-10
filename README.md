@@ -1,4 +1,5 @@
 # FitBuddy
+<<<<<<< HEAD
 
 FitBuddy is a responsive, browser-based fitness demo built with HTML, CSS, Bootstrap, and vanilla JavaScript. It includes account screens, workout planning, timed workout sessions, daily challenges, progress charts, tutorials, and local browser storage.
 
@@ -84,3 +85,6 @@ The app uses these keys:
 ## Safety
 
 Choose comfortable exercise durations and stop if you feel pain, dizziness, or severe discomfort. The bundled activities are general demos and are not a substitute for professional medical or fitness advice.
+=======
+FitBuddy is a gamified fitness application that helps students stay active through workout plans, step tracking, exercise tutorials, daily challenges, timers and rewards. It makes fitness enjoyable and encourages users to build healthy habits through motivation and progress tracking.
+>>>>>>> 94c8d245058453a159a567b7d23155a906154aba
